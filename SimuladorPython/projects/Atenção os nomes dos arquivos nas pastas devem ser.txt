@@ -1,0 +1,55 @@
+1. Densidade de Corrente (J) VS. Campo Elétrico (E)
+densidade_corrente_CCC.csv
+
+densidade_corrente_CFC.csv
+
+densidade_corrente_HC.csv
+
+2. Velocidade Média dos Elétrons VS. Tempo
+velocidade_media_CCC.csv
+
+velocidade_media_CFC.csv
+
+velocidade_media_HC.csv
+
+3. Energia Cinética Média VS. Tempo
+energia_cinetica_media_CCC.csv
+
+energia_cinetica_media_CFC.csv
+
+energia_cinetica_media_HC.csv
+
+4. Tempo Médio entre Colisões VS. Tempo
+tempo_medio_colisoes_CCC.csv
+
+tempo_medio_colisoes_CFC.csv
+
+tempo_medio_colisoes_HC.csv
+
+5. Número de Colisões por Frame
+colisoes_por_frame_CCC.csv
+
+colisoes_por_frame_CFC.csv
+
+colisoes_por_frame_HC.csv
+
+6. Distribuição de Velocidades dos Elétrons (Histograma)
+distribuicao_velocidades_CCC.csv
+
+distribuicao_velocidades_CFC.csv
+
+distribuicao_velocidades_HC.csv
+
+7. Distribuição Espacial dos Elétrons (Eixo X)
+distribuicao_espacial_CCC.csv
+
+distribuicao_espacial_CFC.csv
+
+distribuicao_espacial_HC.csv
+
+8. Número de Elétrons que Cruzaram de um Lado para o Outro VS. Tempo
+eletrons_cruzaram_lado_CCC.csv
+
+eletrons_cruzaram_lado_CFC.csv
+
+eletrons_cruzaram_lado_HC.csv

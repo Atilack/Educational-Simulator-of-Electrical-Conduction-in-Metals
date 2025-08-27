@@ -1,0 +1,8 @@
+1 - Densidade de Corrente (J) VS. Campo Elétrico (E)
+2- Velocidade Média dos Elétrons VS. Tempo
+3- Energia Cinética Média VS. Tempo
+4- Tempo Médio entre Colisões VS. Tempo
+5- Número de Colisões por Frame
+6- Distribuição de Velocidades dos Elétrons (Histograma)
+7- Distribuição Espacial dos Elétrons (Eixo X)
+8 - Número de Elétrons que Cruzaram de um Lado para o Outro VS. Tempo
